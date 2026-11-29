@@ -85,6 +85,12 @@ public class PlayerAttack : MonoBehaviour
             {
                 enemyHealth.TakeDamage(damage);
             }
+
+            BossController bossController = enemy.GetComponent<BossController>();
+            if (bossController != null)
+            {
+                bossController.TakeDamage(damage);
+            }
         }
     }
 

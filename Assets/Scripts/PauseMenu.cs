@@ -3,22 +3,15 @@ using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
-    public GameObject panelPausa;
+    [Header("UI de Pausa")]
+    public GameObject pauseMenuUI;
+    public string mainMenuSceneName = "MainMenu";
 
     private bool isPaused = false;
 
-    void Start()
-    {
-        Time.timeScale = 1f;
-        if (panelPausa != null)
-        {
-            panelPausa.SetActive(false);
-        }
-    }
-
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.P))
+        if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (isPaused)
             {
@@ -31,35 +24,52 @@ public class PauseMenu : MonoBehaviour
         }
     }
 
-    public void Pausar()
-    {
-        isPaused = true;
-        Time.timeScale = 0f;
-        if (panelPausa != null)
-        {
-            panelPausa.SetActive(true);
-        }
-    }
-
     public void Reanudar()
     {
-        isPaused = false;
-        Time.timeScale = 1f;
-        if (panelPausa != null)
+        if (pauseMenuUI != null)
         {
-            panelPausa.SetActive(false);
+            pauseMenuUI.SetActive(false);
         }
+        Time.timeScale = 1f;
+        isPaused = false;
+        ResumeLoopingAudio();
+    }
+
+    public void Pausar()
+    {
+        if (pauseMenuUI != null)
+        {
+            pauseMenuUI.SetActive(true);
+        }
+        Time.timeScale = 0f;
+        isPaused = true;
     }
 
     public void Reiniciar()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        isPaused = false;
+        ResumeLoopingAudio();
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void IrAlMenu()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("MainMenu");
+        isPaused = false;
+        ResumeLoopingAudio();
+        SceneManager.LoadScene(mainMenuSceneName);
+    }
+
+    private void ResumeLoopingAudio()
+    {
+        AudioSource[] sources = FindObjectsByType<AudioSource>(FindObjectsSortMode.None);
+        foreach (AudioSource source in sources)
+        {
+            if (source.loop)
+            {
+                source.UnPause();
+            }
+        }
     }
 }
