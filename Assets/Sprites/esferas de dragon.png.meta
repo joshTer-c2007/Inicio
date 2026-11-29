@@ -1,0 +1,3029 @@
+fileFormatVersion: 2
+guid: cb1d91218ca1d9a499ba702ba13344e9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1457643844939031221
+    second: esferas de dragon_0
+  - first:
+      213: 6183038188164579409
+    second: esferas de dragon_1
+  - first:
+      213: -509067212498863613
+    second: esferas de dragon_2
+  - first:
+      213: -4995879369876511657
+    second: esferas de dragon_3
+  - first:
+      213: -9125844538859103200
+    second: esferas de dragon_4
+  - first:
+      213: 521615741763294891
+    second: esferas de dragon_5
+  - first:
+      213: 2387035587052096467
+    second: esferas de dragon_6
+  - first:
+      213: -6048806547720049737
+    second: esferas de dragon_7
+  - first:
+      213: -5749042272226103926
+    second: esferas de dragon_8
+  - first:
+      213: -6954110003132740769
+    second: esferas de dragon_9
+  - first:
+      213: -1618893264696672255
+    second: esferas de dragon_10
+  - first:
+      213: 8031144060279139093
+    second: esferas de dragon_11
+  - first:
+      213: -2324153978668185264
+    second: esferas de dragon_12
+  - first:
+      213: -2398038821063873367
+    second: esferas de dragon_13
+  - first:
+      213: -8957771358079856322
+    second: esferas de dragon_14
+  - first:
+      213: 7183441281023904429
+    second: esferas de dragon_15
+  - first:
+      213: -196984932041706433
+    second: esferas de dragon_16
+  - first:
+      213: 1400429967127658339
+    second: esferas de dragon_17
+  - first:
+      213: -5193844760539994318
+    second: esferas de dragon_18
+  - first:
+      213: 4547699389811951732
+    second: esferas de dragon_19
+  - first:
+      213: -3717743774973717925
+    second: esferas de dragon_20
+  - first:
+      213: 7333999458105866948
+    second: esferas de dragon_21
+  - first:
+      213: -1759754603760317863
+    second: esferas de dragon_22
+  - first:
+      213: 576425182714973575
+    second: esferas de dragon_23
+  - first:
+      213: 2988787248844704962
+    second: esferas de dragon_24
+  - first:
+      213: -7572937862251927216
+    second: esferas de dragon_25
+  - first:
+      213: 8184929185688758243
+    second: esferas de dragon_26
+  - first:
+      213: -318401599937602637
+    second: esferas de dragon_27
+  - first:
+      213: -5119831629013915028
+    second: esferas de dragon_28
+  - first:
+      213: -6789828881977032648
+    second: esferas de dragon_29
+  - first:
+      213: -4424584942465445047
+    second: esferas de dragon_30
+  - first:
+      213: -1071737170920320454
+    second: esferas de dragon_31
+  - first:
+      213: -2258153452344232356
+    second: esferas de dragon_32
+  - first:
+      213: 1697642325343974096
+    second: esferas de dragon_33
+  - first:
+      213: -287897969235263838
+    second: esferas de dragon_34
+  - first:
+      213: -3690475213412909486
+    second: esferas de dragon_35
+  - first:
+      213: 8715372292154241027
+    second: esferas de dragon_36
+  - first:
+      213: -2963605747698633772
+    second: esferas de dragon_37
+  - first:
+      213: 7799745283126772652
+    second: esferas de dragon_38
+  - first:
+      213: -155208416817693339
+    second: esferas de dragon_39
+  - first:
+      213: -127502803341042612
+    second: esferas de dragon_40
+  - first:
+      213: 3171451177044311336
+    second: esferas de dragon_41
+  - first:
+      213: 6675845166928391106
+    second: esferas de dragon_42
+  - first:
+      213: 2549278292697638641
+    second: esferas de dragon_43
+  - first:
+      213: 1746071517757507658
+    second: esferas de dragon_44
+  - first:
+      213: 8367451937292031824
+    second: esferas de dragon_45
+  - first:
+      213: -7460807332753843526
+    second: esferas de dragon_46
+  - first:
+      213: -8313077423819186332
+    second: esferas de dragon_47
+  - first:
+      213: -5413065809818694414
+    second: esferas de dragon_48
+  - first:
+      213: 4531064543312481876
+    second: esferas de dragon_49
+  - first:
+      213: -7023005306280453699
+    second: esferas de dragon_50
+  - first:
+      213: -3412075007092880601
+    second: esferas de dragon_51
+  - first:
+      213: -3329040999147460542
+    second: esferas de dragon_52
+  - first:
+      213: 6132191440089204053
+    second: esferas de dragon_53
+  - first:
+      213: -5932082718215276532
+    second: esferas de dragon_54
+  - first:
+      213: 3978550071451777183
+    second: esferas de dragon_55
+  - first:
+      213: 1364408855497223414
+    second: esferas de dragon_56
+  - first:
+      213: -6223229327206850974
+    second: esferas de dragon_57
+  - first:
+      213: 9050593906672022098
+    second: esferas de dragon_58
+  - first:
+      213: 4914219382524716928
+    second: esferas de dragon_59
+  - first:
+      213: -8164009698840647842
+    second: esferas de dragon_60
+  - first:
+      213: -737130144110592343
+    second: esferas de dragon_61
+  - first:
+      213: 7436563620412818075
+    second: esferas de dragon_62
+  - first:
+      213: 124286183203725653
+    second: esferas de dragon_63
+  - first:
+      213: -1024714305912692090
+    second: esferas de dragon_64
+  - first:
+      213: -2505552014579186669
+    second: esferas de dragon_65
+  - first:
+      213: 5620865657811095826
+    second: esferas de dragon_66
+  - first:
+      213: -1687411912948639825
+    second: esferas de dragon_67
+  - first:
+      213: 4840532953937171786
+    second: esferas de dragon_68
+  - first:
+      213: 7167509036492085193
+    second: esferas de dragon_69
+  - first:
+      213: -5338432236412376777
+    second: esferas de dragon_70
+  - first:
+      213: 4567035013063442408
+    second: esferas de dragon_71
+  - first:
+      213: 7949257718819777790
+    second: esferas de dragon_72
+  - first:
+      213: -3083074895007614057
+    second: esferas de dragon_73
+  - first:
+      213: 6202642739730739144
+    second: esferas de dragon_74
+  - first:
+      213: 3914396740851101756
+    second: esferas de dragon_75
+  - first:
+      213: 2701789456662849058
+    second: esferas de dragon_76
+  - first:
+      213: -8346535975817513562
+    second: esferas de dragon_77
+  - first:
+      213: -2198690387979729618
+    second: esferas de dragon_78
+  - first:
+      213: -5258221925400039510
+    second: esferas de dragon_79
+  - first:
+      213: 5162798761663559681
+    second: esferas de dragon_80
+  - first:
+      213: -1913066322958717904
+    second: esferas de dragon_81
+  - first:
+      213: 2584388620881109783
+    second: esferas de dragon_82
+  - first:
+      213: -4250598115694844292
+    second: esferas de dragon_83
+  - first:
+      213: 8980637328641042212
+    second: esferas de dragon_84
+  - first:
+      213: 3663410652636197254
+    second: esferas de dragon_85
+  - first:
+      213: -6112450358881870299
+    second: esferas de dragon_86
+  - first:
+      213: -2331954768710578277
+    second: esferas de dragon_87
+  - first:
+      213: 7158165899515980004
+    second: esferas de dragon_88
+  - first:
+      213: 180876454466486593
+    second: esferas de dragon_89
+  - first:
+      213: 3358148239076584512
+    second: esferas de dragon_90
+  - first:
+      213: -4226365039937512050
+    second: esferas de dragon_91
+  - first:
+      213: 4713936976956258343
+    second: esferas de dragon_92
+  - first:
+      213: 716482297562547716
+    second: esferas de dragon_93
+  - first:
+      213: -9110130904579922432
+    second: esferas de dragon_94
+  - first:
+      213: -1244090562575981584
+    second: esferas de dragon_95
+  - first:
+      213: 7114354260158135476
+    second: esferas de dragon_96
+  - first:
+      213: -629389052239302120
+    second: esferas de dragon_97
+  - first:
+      213: -2544242407318936232
+    second: esferas de dragon_98
+  - first:
+      213: -2551906304748482618
+    second: esferas de dragon_99
+  - first:
+      213: -8830703696538839701
+    second: esferas de dragon_100
+  - first:
+      213: 5391210191916248067
+    second: esferas de dragon_101
+  - first:
+      213: 8754467078323744616
+    second: esferas de dragon_102
+  - first:
+      213: 1702960285588314927
+    second: esferas de dragon_103
+  - first:
+      213: -1325831349685988760
+    second: esferas de dragon_104
+  - first:
+      213: 1167231594563737695
+    second: esferas de dragon_105
+  - first:
+      213: 809167461684306376
+    second: esferas de dragon_106
+  - first:
+      213: 4051259943695199537
+    second: esferas de dragon_107
+  - first:
+      213: 3247183840701346738
+    second: esferas de dragon_108
+  - first:
+      213: 498254973254664292
+    second: esferas de dragon_109
+  - first:
+      213: -2091357423334684482
+    second: esferas de dragon_110
+  - first:
+      213: 8894561999225470964
+    second: esferas de dragon_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: esferas de dragon_0
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 813
+        width: 144
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b220a2aa579a3410800000000000000
+      internalID: 1457643844939031221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_1
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 948
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150893619709ec550800000000000000
+      internalID: 6183038188164579409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_2
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 923
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30af430411e6fe8f0800000000000000
+      internalID: -509067212498863613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_3
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 939
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754eec1be221baab0800000000000000
+      internalID: -4995879369876511657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_4
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 939
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c5dd12ebc7a5180800000000000000
+      internalID: -9125844538859103200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_5
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 934
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba69d05e0c62d3700800000000000000
+      internalID: 521615741763294891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_6
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 927
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbc4782834702120800000000000000
+      internalID: 2387035587052096467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 902
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbe6182e725e0ca0800000000000000
+      internalID: -6048806547720049737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_8
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 901
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d224d538c4730b0800000000000000
+      internalID: -5749042272226103926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_9
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 900
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b484eebc90e7f90800000000000000
+      internalID: -6954110003132740769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_10
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 901
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1008b7c27298889e0800000000000000
+      internalID: -1618893264696672255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_11
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 892
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b2de4d8fa547f60800000000000000
+      internalID: 8031144060279139093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_12
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 917
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0590c223542febfd0800000000000000
+      internalID: -2324153978668185264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_13
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 914
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac24e8c56478bed0800000000000000
+      internalID: -2398038821063873367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_14
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 869
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e315b7ef86a9fa380800000000000000
+      internalID: -8957771358079856322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_15
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 919
+        width: 44
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa8e4c19c5b0b360800000000000000
+      internalID: 7183441281023904429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_16
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 909
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34bc8b7f3b244df0800000000000000
+      internalID: -196984932041706433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 893
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fb473a2a35f6310800000000000000
+      internalID: 1400429967127658339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_18
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 899
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2376d7d55b1cbe7b0800000000000000
+      internalID: -5193844760539994318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 892
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4788003108cac1f30800000000000000
+      internalID: 4547699389811951732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_20
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 898
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5295ceebbbe76cc0800000000000000
+      internalID: -3717743774973717925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_21
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 891
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cabe4366a997c560800000000000000
+      internalID: 7333999458105866948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_22
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 897
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a020fe2881497e0800000000000000
+      internalID: -1759754603760317863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_23
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 888
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dc05f46afdff700800000000000000
+      internalID: 576425182714973575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_24
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 894
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc0b94ea2e4a7920800000000000000
+      internalID: 2988787248844704962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_25
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 870
+        width: 7
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0592e5e232587e690800000000000000
+      internalID: -7572937862251927216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_26
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 906
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7a4b09ab5b69170800000000000000
+      internalID: 8184929185688758243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_27
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 903
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb9dcb8e6fc49bf0800000000000000
+      internalID: -318401599937602637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_28
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 874
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ae0da6244b2f8b0800000000000000
+      internalID: -5119831629013915028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_29
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 877
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830421c1b9ea5c1a0800000000000000
+      internalID: -6789828881977032648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_30
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 882
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9431ec1ff67b892c0800000000000000
+      internalID: -4424584942465445047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_31
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 880
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3256baa8bc6021f0800000000000000
+      internalID: -1071737170920320454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_32
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 876
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5633b8366d69a0e0800000000000000
+      internalID: -2258153452344232356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_33
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 881
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2bbcd43bc3f8710800000000000000
+      internalID: 1697642325343974096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_34
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 880
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aefc24825e210cf0800000000000000
+      internalID: -287897969235263838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_35
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 873
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25eb32ca85cc8ccc0800000000000000
+      internalID: -3690475213412909486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_36
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 880
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300b2277ce833f870800000000000000
+      internalID: 8715372292154241027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_37
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 867
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3fd1a36482fd6d0800000000000000
+      internalID: -2963605747698633772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_38
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 886
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3cc4b92034e3c60800000000000000
+      internalID: 7799745283126772652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_39
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 872
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d3e6964c698ddf0800000000000000
+      internalID: -155208416817693339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_40
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 879
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c9dfa30e40b3ef0800000000000000
+      internalID: -127502803341042612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_41
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 885
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d783eda02430c20800000000000000
+      internalID: 3171451177044311336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_42
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 871
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb66462fcd55ac50800000000000000
+      internalID: 6675845166928391106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_43
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 878
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f66bddb91bd06320800000000000000
+      internalID: 2549278292697638641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_44
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 884
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a480d585bca4b3810800000000000000
+      internalID: 1746071517757507658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_45
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 868
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057127d44392f1470800000000000000
+      internalID: 8367451937292031824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_46
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 875
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abad3998243e57890800000000000000
+      internalID: -7460807332753843526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_47
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 881
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f10faa02402ac80800000000000000
+      internalID: -8313077423819186332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_48
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 856
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcc1fb535de0e4b0800000000000000
+      internalID: -5413065809818694414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_49
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 856
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e028e023391ee30800000000000000
+      internalID: 4531064543312481876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_50
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 858
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9587722e5498e90800000000000000
+      internalID: -7023005306280453699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_51
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 860
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b8d37ebdfd5a0d0800000000000000
+      internalID: -3412075007092880601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_52
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 861
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248aa1b69dedcc1d0800000000000000
+      internalID: -3329040999147460542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_53
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 860
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555453100abe91550800000000000000
+      internalID: 6132191440089204053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_54
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 866
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c087b8282320dada0800000000000000
+      internalID: -5932082718215276532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_55
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 859
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98fcf1f536a63730800000000000000
+      internalID: 3978550071451777183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_56
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 865
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc2f4800aa5fe210800000000000000
+      internalID: 1364408855497223414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_57
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 856
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26eda0426e5a2a9a0800000000000000
+      internalID: -6223229327206850974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_58
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 862
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252308db43b2a9d70800000000000000
+      internalID: 9050593906672022098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_59
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 848
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087a9b3ed70d23440800000000000000
+      internalID: 4914219382524716928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_60
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 863
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5762c50f6c93be80800000000000000
+      internalID: -8164009698840647842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_61
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 862
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae3e071a0035c5f0800000000000000
+      internalID: -737130144110592343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_62
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 862
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b928c40563bf33760800000000000000
+      internalID: 7436563620412818075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_63
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 857
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551e85800ad89b100800000000000000
+      internalID: 124286183203725653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_64
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 852
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68220d794cb77c1f0800000000000000
+      internalID: -1024714305912692090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_65
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 846
+        width: 29
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3144ebcb7bd7a3dd0800000000000000
+      internalID: -2505552014579186669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_66
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 851
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211d5000983510e40800000000000000
+      internalID: 5620865657811095826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_67
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 863
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa71fe23ecb1598e0800000000000000
+      internalID: -1687411912948639825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_68
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 847
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a455ffa43170d2340800000000000000
+      internalID: 4840532953937171786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_69
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 841
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7538c5e7b187360800000000000000
+      internalID: 7167509036492085193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_70
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 854
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739652b4a241ae5b0800000000000000
+      internalID: -5338432236412376777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_71
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 864
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8effa6ea52e516f30800000000000000
+      internalID: 4567035013063442408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_72
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 842
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efce84e37cf615e60800000000000000
+      internalID: 7949257718819777790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_73
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 851
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b7523c7b7b635d0800000000000000
+      internalID: -3083074895007614057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_74
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 832
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf6e4275b6341650800000000000000
+      internalID: 6202642739730739144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_75
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 816
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c307060b81bb25630800000000000000
+      internalID: 3914396740851101756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_76
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 831
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226e846323fae7520800000000000000
+      internalID: 2701789456662849058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_77
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 837
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5f06870c52b2c80800000000000000
+      internalID: -8346535975817513562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_78
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 761
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e250765cdbeac71e0800000000000000
+      internalID: -2198690387979729618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_79
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 748
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf2c52a40b0707b0800000000000000
+      internalID: -5258221925400039510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_80
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 767
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10878cbbe12f5a740800000000000000
+      internalID: 5162798761663559681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_81
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 754
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c684ca05c6375e0800000000000000
+      internalID: -1913066322958717904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_82
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 759
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7132e2d02c79dd320800000000000000
+      internalID: 2584388620881109783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_83
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 765
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76601fc887d205c0800000000000000
+      internalID: -4250598115694844292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_84
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 752
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4272346a112a1ac70800000000000000
+      internalID: 8980637328641042212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_85
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 755
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68133c8349c07d230800000000000000
+      internalID: 3663410652636197254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_86
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 761
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e13a3a8c63c2ba0800000000000000
+      internalID: -6112450358881870299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_87
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 748
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f4aba3e7b33afd0800000000000000
+      internalID: -2331954768710578277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_88
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 741
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8e6f3c5f9e65360800000000000000
+      internalID: 7158165899515980004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_89
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 729
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14105b05d2a928200800000000000000
+      internalID: 180876454466486593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_90
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 735
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c634df70a8a9e20800000000000000
+      internalID: 3358148239076584512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_91
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 739
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d156f636fe855c0800000000000000
+      internalID: -4226365039937512050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_92
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 727
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7287e0d74b44b6140800000000000000
+      internalID: 4713936976956258343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_93
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 746
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40642128ad471f900800000000000000
+      internalID: 716482297562547716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_94
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 733
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006a437b530529180800000000000000
+      internalID: -9110130904579922432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_95
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 735
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f32e3d893a1cbee0800000000000000
+      internalID: -1244090562575981584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_96
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 742
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc330391834bb260800000000000000
+      internalID: 7114354260158135476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_97
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 729
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812b1cbddf5f347f0800000000000000
+      internalID: -629389052239302120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_98
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 723
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8552541b20901bcd0800000000000000
+      internalID: -2544242407318936232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_99
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 497
+        width: 130
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf03658cbec59cd0800000000000000
+      internalID: -2551906304748482618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_100
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 496
+        width: 130
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65d21b66c9037580800000000000000
+      internalID: -8830703696538839701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_101
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 505
+        width: 130
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c22ae0b1d61da40800000000000000
+      internalID: 5391210191916248067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_102
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 303
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fa651bc6d1e7970800000000000000
+      internalID: 8754467078323744616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_103
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 300
+        width: 51
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bd6196b5122a710800000000000000
+      internalID: 1702960285588314927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_104
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 323
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862d3e97963b99de0800000000000000
+      internalID: -1325831349685988760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_105
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 322
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58959473f6d23010800000000000000
+      internalID: 1167231594563737695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_106
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 298
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c16f7de48dba3b00800000000000000
+      internalID: 809167461684306376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_107
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 303
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13da8bc4477f83830800000000000000
+      internalID: 4051259943695199537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_108
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 301
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b37461bf70501d20800000000000000
+      internalID: 3247183840701346738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_109
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 277
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4608a6022482ae600800000000000000
+      internalID: 498254973254664292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_110
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 277
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb882c301810af2e0800000000000000
+      internalID: -2091357423334684482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: esferas de dragon_111
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 377
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffb58c4305df6b70800000000000000
+      internalID: 8894561999225470964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      esferas de dragon_0: 1457643844939031221
+      esferas de dragon_1: 6183038188164579409
+      esferas de dragon_10: -1618893264696672255
+      esferas de dragon_100: -8830703696538839701
+      esferas de dragon_101: 5391210191916248067
+      esferas de dragon_102: 8754467078323744616
+      esferas de dragon_103: 1702960285588314927
+      esferas de dragon_104: -1325831349685988760
+      esferas de dragon_105: 1167231594563737695
+      esferas de dragon_106: 809167461684306376
+      esferas de dragon_107: 4051259943695199537
+      esferas de dragon_108: 3247183840701346738
+      esferas de dragon_109: 498254973254664292
+      esferas de dragon_11: 8031144060279139093
+      esferas de dragon_110: -2091357423334684482
+      esferas de dragon_111: 8894561999225470964
+      esferas de dragon_12: -2324153978668185264
+      esferas de dragon_13: -2398038821063873367
+      esferas de dragon_14: -8957771358079856322
+      esferas de dragon_15: 7183441281023904429
+      esferas de dragon_16: -196984932041706433
+      esferas de dragon_17: 1400429967127658339
+      esferas de dragon_18: -5193844760539994318
+      esferas de dragon_19: 4547699389811951732
+      esferas de dragon_2: -509067212498863613
+      esferas de dragon_20: -3717743774973717925
+      esferas de dragon_21: 7333999458105866948
+      esferas de dragon_22: -1759754603760317863
+      esferas de dragon_23: 576425182714973575
+      esferas de dragon_24: 2988787248844704962
+      esferas de dragon_25: -7572937862251927216
+      esferas de dragon_26: 8184929185688758243
+      esferas de dragon_27: -318401599937602637
+      esferas de dragon_28: -5119831629013915028
+      esferas de dragon_29: -6789828881977032648
+      esferas de dragon_3: -4995879369876511657
+      esferas de dragon_30: -4424584942465445047
+      esferas de dragon_31: -1071737170920320454
+      esferas de dragon_32: -2258153452344232356
+      esferas de dragon_33: 1697642325343974096
+      esferas de dragon_34: -287897969235263838
+      esferas de dragon_35: -3690475213412909486
+      esferas de dragon_36: 8715372292154241027
+      esferas de dragon_37: -2963605747698633772
+      esferas de dragon_38: 7799745283126772652
+      esferas de dragon_39: -155208416817693339
+      esferas de dragon_4: -9125844538859103200
+      esferas de dragon_40: -127502803341042612
+      esferas de dragon_41: 3171451177044311336
+      esferas de dragon_42: 6675845166928391106
+      esferas de dragon_43: 2549278292697638641
+      esferas de dragon_44: 1746071517757507658
+      esferas de dragon_45: 8367451937292031824
+      esferas de dragon_46: -7460807332753843526
+      esferas de dragon_47: -8313077423819186332
+      esferas de dragon_48: -5413065809818694414
+      esferas de dragon_49: 4531064543312481876
+      esferas de dragon_5: 521615741763294891
+      esferas de dragon_50: -7023005306280453699
+      esferas de dragon_51: -3412075007092880601
+      esferas de dragon_52: -3329040999147460542
+      esferas de dragon_53: 6132191440089204053
+      esferas de dragon_54: -5932082718215276532
+      esferas de dragon_55: 3978550071451777183
+      esferas de dragon_56: 1364408855497223414
+      esferas de dragon_57: -6223229327206850974
+      esferas de dragon_58: 9050593906672022098
+      esferas de dragon_59: 4914219382524716928
+      esferas de dragon_6: 2387035587052096467
+      esferas de dragon_60: -8164009698840647842
+      esferas de dragon_61: -737130144110592343
+      esferas de dragon_62: 7436563620412818075
+      esferas de dragon_63: 124286183203725653
+      esferas de dragon_64: -1024714305912692090
+      esferas de dragon_65: -2505552014579186669
+      esferas de dragon_66: 5620865657811095826
+      esferas de dragon_67: -1687411912948639825
+      esferas de dragon_68: 4840532953937171786
+      esferas de dragon_69: 7167509036492085193
+      esferas de dragon_7: -6048806547720049737
+      esferas de dragon_70: -5338432236412376777
+      esferas de dragon_71: 4567035013063442408
+      esferas de dragon_72: 7949257718819777790
+      esferas de dragon_73: -3083074895007614057
+      esferas de dragon_74: 6202642739730739144
+      esferas de dragon_75: 3914396740851101756
+      esferas de dragon_76: 2701789456662849058
+      esferas de dragon_77: -8346535975817513562
+      esferas de dragon_78: -2198690387979729618
+      esferas de dragon_79: -5258221925400039510
+      esferas de dragon_8: -5749042272226103926
+      esferas de dragon_80: 5162798761663559681
+      esferas de dragon_81: -1913066322958717904
+      esferas de dragon_82: 2584388620881109783
+      esferas de dragon_83: -4250598115694844292
+      esferas de dragon_84: 8980637328641042212
+      esferas de dragon_85: 3663410652636197254
+      esferas de dragon_86: -6112450358881870299
+      esferas de dragon_87: -2331954768710578277
+      esferas de dragon_88: 7158165899515980004
+      esferas de dragon_89: 180876454466486593
+      esferas de dragon_9: -6954110003132740769
+      esferas de dragon_90: 3358148239076584512
+      esferas de dragon_91: -4226365039937512050
+      esferas de dragon_92: 4713936976956258343
+      esferas de dragon_93: 716482297562547716
+      esferas de dragon_94: -9110130904579922432
+      esferas de dragon_95: -1244090562575981584
+      esferas de dragon_96: 7114354260158135476
+      esferas de dragon_97: -629389052239302120
+      esferas de dragon_98: -2544242407318936232
+      esferas de dragon_99: -2551906304748482618
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

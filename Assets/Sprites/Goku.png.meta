@@ -1,0 +1,7813 @@
+fileFormatVersion: 2
+guid: 29a54e5b92dbff3488caa9410d32524b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3782295498666948096
+    second: Goku_0
+  - first:
+      213: 4062305573702807536
+    second: Goku_1
+  - first:
+      213: -2306128731895344559
+    second: Goku_2
+  - first:
+      213: 6950641189731320848
+    second: Goku_3
+  - first:
+      213: 6185959664337609527
+    second: Goku_4
+  - first:
+      213: -862322106074578673
+    second: Goku_5
+  - first:
+      213: 7394504018528150993
+    second: Goku_6
+  - first:
+      213: -5126248424983268821
+    second: Goku_7
+  - first:
+      213: 4407065611488130100
+    second: Goku_8
+  - first:
+      213: 5317288943731157546
+    second: Goku_9
+  - first:
+      213: 6242240605415576480
+    second: Goku_10
+  - first:
+      213: -6111598345093434905
+    second: Goku_11
+  - first:
+      213: -4247067732260157394
+    second: Goku_12
+  - first:
+      213: -8448101863828039309
+    second: Goku_13
+  - first:
+      213: -115467106497570914
+    second: Goku_14
+  - first:
+      213: 352113989598561218
+    second: Goku_15
+  - first:
+      213: 2743462872035063496
+    second: Goku_16
+  - first:
+      213: -8472359311778548484
+    second: Goku_17
+  - first:
+      213: -8332836326702877399
+    second: Goku_18
+  - first:
+      213: 5234207432260947187
+    second: Goku_19
+  - first:
+      213: 4820537194090546344
+    second: Goku_20
+  - first:
+      213: -8837677446659800826
+    second: Goku_21
+  - first:
+      213: 1288908538102005765
+    second: Goku_22
+  - first:
+      213: 976146508934662148
+    second: Goku_23
+  - first:
+      213: 3278636842567705886
+    second: Goku_24
+  - first:
+      213: -4794308328450278840
+    second: Goku_25
+  - first:
+      213: -4812892144870843533
+    second: Goku_26
+  - first:
+      213: -8713445654910737529
+    second: Goku_27
+  - first:
+      213: 4000255073688927276
+    second: Goku_28
+  - first:
+      213: -2221594441865700082
+    second: Goku_29
+  - first:
+      213: 2393747167288683033
+    second: Goku_30
+  - first:
+      213: 2421148879820481607
+    second: Goku_31
+  - first:
+      213: -506559561564791340
+    second: Goku_32
+  - first:
+      213: -4464144621945665705
+    second: Goku_33
+  - first:
+      213: -463514400555564091
+    second: Goku_34
+  - first:
+      213: 2946476030718307130
+    second: Goku_35
+  - first:
+      213: -738582609108303313
+    second: Goku_36
+  - first:
+      213: 5440623751342084193
+    second: Goku_37
+  - first:
+      213: 2003293507127420972
+    second: Goku_38
+  - first:
+      213: -8097653303829028592
+    second: Goku_39
+  - first:
+      213: 1514434188903990499
+    second: Goku_40
+  - first:
+      213: 2092813082128327004
+    second: Goku_41
+  - first:
+      213: 1280243703758292747
+    second: Goku_42
+  - first:
+      213: 8695005664830343478
+    second: Goku_43
+  - first:
+      213: -7145338387140892926
+    second: Goku_44
+  - first:
+      213: -289085705695567735
+    second: Goku_45
+  - first:
+      213: -4294674254315672811
+    second: Goku_46
+  - first:
+      213: 2626582389701326049
+    second: Goku_47
+  - first:
+      213: 7439038243622650758
+    second: Goku_48
+  - first:
+      213: -4485549171453200449
+    second: Goku_49
+  - first:
+      213: -1384259014124684631
+    second: Goku_50
+  - first:
+      213: -1873693840326408855
+    second: Goku_51
+  - first:
+      213: 3428946986110322208
+    second: Goku_52
+  - first:
+      213: 6012276430152676776
+    second: Goku_53
+  - first:
+      213: 7979793366820537084
+    second: Goku_54
+  - first:
+      213: -8893643721274729535
+    second: Goku_55
+  - first:
+      213: 3616333074520041316
+    second: Goku_56
+  - first:
+      213: -6065071428744208587
+    second: Goku_57
+  - first:
+      213: 2404980500781388272
+    second: Goku_58
+  - first:
+      213: -1369845030339344706
+    second: Goku_59
+  - first:
+      213: -5642244489171405575
+    second: Goku_60
+  - first:
+      213: -3920851562734706758
+    second: Goku_61
+  - first:
+      213: 4877205235739318382
+    second: Goku_62
+  - first:
+      213: -5994184148488248502
+    second: Goku_63
+  - first:
+      213: -1544572425725080403
+    second: Goku_64
+  - first:
+      213: -5732157478598779178
+    second: Goku_65
+  - first:
+      213: -1214652152390758132
+    second: Goku_66
+  - first:
+      213: -4528506497838854804
+    second: Goku_67
+  - first:
+      213: -5771233891148855585
+    second: Goku_68
+  - first:
+      213: -9044205101203661154
+    second: Goku_69
+  - first:
+      213: 7947358369172570728
+    second: Goku_70
+  - first:
+      213: 5575045160564304620
+    second: Goku_71
+  - first:
+      213: 4268186207075638859
+    second: Goku_72
+  - first:
+      213: -2483487233870175199
+    second: Goku_73
+  - first:
+      213: -6563380117308071806
+    second: Goku_74
+  - first:
+      213: 3877984391594836236
+    second: Goku_75
+  - first:
+      213: 6649354357825132413
+    second: Goku_76
+  - first:
+      213: 8880082960653294367
+    second: Goku_77
+  - first:
+      213: -7485063251920565310
+    second: Goku_78
+  - first:
+      213: 6994180469408244001
+    second: Goku_79
+  - first:
+      213: 7922048924368468608
+    second: Goku_80
+  - first:
+      213: 8758076133953430243
+    second: Goku_81
+  - first:
+      213: -1382185515390585012
+    second: Goku_82
+  - first:
+      213: 4749170302214143556
+    second: Goku_83
+  - first:
+      213: -2732693046820820708
+    second: Goku_84
+  - first:
+      213: -7620504901411486105
+    second: Goku_85
+  - first:
+      213: 1932955817154327255
+    second: Goku_86
+  - first:
+      213: -8259153535263944713
+    second: Goku_87
+  - first:
+      213: -630319520682376035
+    second: Goku_88
+  - first:
+      213: -2685375599126739871
+    second: Goku_89
+  - first:
+      213: 8968300340912165602
+    second: Goku_90
+  - first:
+      213: 7748494434395189467
+    second: Goku_91
+  - first:
+      213: -8658554609550284177
+    second: Goku_92
+  - first:
+      213: -1231809165718450523
+    second: Goku_93
+  - first:
+      213: -8875155808308397409
+    second: Goku_94
+  - first:
+      213: 5381492491097939874
+    second: Goku_95
+  - first:
+      213: -4148572329826463325
+    second: Goku_96
+  - first:
+      213: -877442365061645411
+    second: Goku_97
+  - first:
+      213: 8243347638745309992
+    second: Goku_98
+  - first:
+      213: 5206264846653064546
+    second: Goku_99
+  - first:
+      213: -8592084569341219258
+    second: Goku_100
+  - first:
+      213: -2207540741689273147
+    second: Goku_101
+  - first:
+      213: 2396695450750660448
+    second: Goku_102
+  - first:
+      213: -3318492770549805296
+    second: Goku_103
+  - first:
+      213: 7604170554159820118
+    second: Goku_104
+  - first:
+      213: -2000146547281260749
+    second: Goku_105
+  - first:
+      213: -8082071308953841278
+    second: Goku_106
+  - first:
+      213: 5259649926343969652
+    second: Goku_107
+  - first:
+      213: 4315890937689575171
+    second: Goku_108
+  - first:
+      213: -4492811179272540961
+    second: Goku_109
+  - first:
+      213: 3860479532310689590
+    second: Goku_110
+  - first:
+      213: 1226906161886658674
+    second: Goku_111
+  - first:
+      213: 5617586815657366085
+    second: Goku_112
+  - first:
+      213: -856451977927228510
+    second: Goku_113
+  - first:
+      213: 6100140425257059862
+    second: Goku_114
+  - first:
+      213: -5206616489399118483
+    second: Goku_115
+  - first:
+      213: 8394404147280662873
+    second: Goku_116
+  - first:
+      213: -2404244526628434752
+    second: Goku_117
+  - first:
+      213: 1267097704451425375
+    second: Goku_118
+  - first:
+      213: -371667279175364482
+    second: Goku_119
+  - first:
+      213: -3122113379230482338
+    second: Goku_120
+  - first:
+      213: -2143758934000909021
+    second: Goku_121
+  - first:
+      213: 931691168226629030
+    second: Goku_122
+  - first:
+      213: 3555669265063322949
+    second: Goku_123
+  - first:
+      213: -1959432562947459205
+    second: Goku_124
+  - first:
+      213: 1803287331058784544
+    second: Goku_125
+  - first:
+      213: -1637206696530263028
+    second: Goku_126
+  - first:
+      213: -1055135903877843334
+    second: Goku_127
+  - first:
+      213: -1512607830100433120
+    second: Goku_128
+  - first:
+      213: -1058471363856684032
+    second: Goku_129
+  - first:
+      213: 8668486921444864313
+    second: Goku_130
+  - first:
+      213: 899431074608771601
+    second: Goku_131
+  - first:
+      213: -2156171058084552108
+    second: Goku_132
+  - first:
+      213: -5094728745459196754
+    second: Goku_133
+  - first:
+      213: 1663547926390260830
+    second: Goku_134
+  - first:
+      213: -4237217892215050741
+    second: Goku_135
+  - first:
+      213: -6283874932797339221
+    second: Goku_136
+  - first:
+      213: 749806706857318734
+    second: Goku_137
+  - first:
+      213: -5685365996781537276
+    second: Goku_138
+  - first:
+      213: -267165562338599380
+    second: Goku_139
+  - first:
+      213: 6751358704973447223
+    second: Goku_140
+  - first:
+      213: 2774282524985035817
+    second: Goku_141
+  - first:
+      213: 1687740590106566511
+    second: Goku_142
+  - first:
+      213: 4826940307965506545
+    second: Goku_143
+  - first:
+      213: -8799449149373151530
+    second: Goku_144
+  - first:
+      213: -2479047090409078389
+    second: Goku_145
+  - first:
+      213: -9003167783598470473
+    second: Goku_146
+  - first:
+      213: 2865235755880266139
+    second: Goku_147
+  - first:
+      213: 5469066781949216704
+    second: Goku_148
+  - first:
+      213: -3450845772571862289
+    second: Goku_149
+  - first:
+      213: -6271450780145294717
+    second: Goku_150
+  - first:
+      213: -8818474348961961533
+    second: Goku_151
+  - first:
+      213: 6537375675830379793
+    second: Goku_152
+  - first:
+      213: -3017685295978342265
+    second: Goku_153
+  - first:
+      213: -4203791263538277877
+    second: Goku_154
+  - first:
+      213: -3115074829411365203
+    second: Goku_155
+  - first:
+      213: -8941915099482172908
+    second: Goku_156
+  - first:
+      213: 7817734203222400598
+    second: Goku_157
+  - first:
+      213: 4110040481091603820
+    second: Goku_158
+  - first:
+      213: -6219375998709550166
+    second: Goku_159
+  - first:
+      213: 8639003230862661901
+    second: Goku_160
+  - first:
+      213: 6902769494098355769
+    second: Goku_161
+  - first:
+      213: 1466247425755494568
+    second: Goku_162
+  - first:
+      213: 6938041727707288167
+    second: Goku_163
+  - first:
+      213: -7312428709949425619
+    second: Goku_164
+  - first:
+      213: 362038461011159083
+    second: Goku_165
+  - first:
+      213: 1920123086120752973
+    second: Goku_166
+  - first:
+      213: -1103371296942561343
+    second: Goku_167
+  - first:
+      213: 6927975116356347502
+    second: Goku_168
+  - first:
+      213: 4398445357800257008
+    second: Goku_169
+  - first:
+      213: -4607100887978892900
+    second: Goku_170
+  - first:
+      213: 8926304004284540523
+    second: Goku_171
+  - first:
+      213: -1989284525582868323
+    second: Goku_172
+  - first:
+      213: 2049927118099215850
+    second: Goku_173
+  - first:
+      213: 5129413849024279682
+    second: Goku_174
+  - first:
+      213: 697120434717671674
+    second: Goku_175
+  - first:
+      213: 2239443621767159882
+    second: Goku_176
+  - first:
+      213: -6467506809350302451
+    second: Goku_177
+  - first:
+      213: -2061763293861933009
+    second: Goku_178
+  - first:
+      213: 3082782382498439951
+    second: Goku_179
+  - first:
+      213: 3978660330025480557
+    second: Goku_180
+  - first:
+      213: 6364309941596212270
+    second: Goku_181
+  - first:
+      213: 1422375613345149156
+    second: Goku_182
+  - first:
+      213: -564906345669549908
+    second: Goku_183
+  - first:
+      213: 4080884249884183172
+    second: Goku_184
+  - first:
+      213: 3255066349514992574
+    second: Goku_185
+  - first:
+      213: -3538861958126001024
+    second: Goku_186
+  - first:
+      213: -336736040577442193
+    second: Goku_187
+  - first:
+      213: 506178285216848264
+    second: Goku_188
+  - first:
+      213: -5078480919795585940
+    second: Goku_189
+  - first:
+      213: -7996597383079933015
+    second: Goku_190
+  - first:
+      213: -7592200908669106244
+    second: Goku_191
+  - first:
+      213: 2885043444307741115
+    second: Goku_192
+  - first:
+      213: 5030283706527617803
+    second: Goku_193
+  - first:
+      213: 2041661721939364679
+    second: Goku_194
+  - first:
+      213: -4812523512886114999
+    second: Goku_195
+  - first:
+      213: -5334099021344329911
+    second: Goku_196
+  - first:
+      213: 5114035460805943984
+    second: Goku_197
+  - first:
+      213: -6193324312720977985
+    second: Goku_198
+  - first:
+      213: -8894054261366163204
+    second: Goku_199
+  - first:
+      213: 3565243620740723090
+    second: Goku_200
+  - first:
+      213: -7533353010735712682
+    second: Goku_201
+  - first:
+      213: -3635755371647198039
+    second: Goku_202
+  - first:
+      213: -8023104740815996495
+    second: Goku_203
+  - first:
+      213: -2801724625637655478
+    second: Goku_204
+  - first:
+      213: -4347908025356855577
+    second: Goku_205
+  - first:
+      213: 5554512433056679942
+    second: Goku_206
+  - first:
+      213: -4939315342826090159
+    second: Goku_207
+  - first:
+      213: 3570004243261401493
+    second: Goku_208
+  - first:
+      213: 971409904441873281
+    second: Goku_209
+  - first:
+      213: -8336210726650626919
+    second: Goku_210
+  - first:
+      213: -802222765489142562
+    second: Goku_211
+  - first:
+      213: 2802876051183913153
+    second: Goku_212
+  - first:
+      213: -6928225083952246826
+    second: Goku_213
+  - first:
+      213: -3742312476230996734
+    second: Goku_214
+  - first:
+      213: -1820127920199153195
+    second: Goku_215
+  - first:
+      213: 6995749855626242592
+    second: Goku_216
+  - first:
+      213: -73867162057486690
+    second: Goku_217
+  - first:
+      213: 8327536227673903347
+    second: Goku_218
+  - first:
+      213: 2447532267939330765
+    second: Goku_219
+  - first:
+      213: 6135806242534411349
+    second: Goku_220
+  - first:
+      213: -3164677895612773595
+    second: Goku_221
+  - first:
+      213: -8358107873723276097
+    second: Goku_222
+  - first:
+      213: 3923642300462523982
+    second: Goku_223
+  - first:
+      213: -1966764804723915032
+    second: Goku_224
+  - first:
+      213: 3200071161087829451
+    second: Goku_225
+  - first:
+      213: 9151358008123664391
+    second: Goku_226
+  - first:
+      213: -5854700492270973318
+    second: Goku_227
+  - first:
+      213: 2057340078898276793
+    second: Goku_228
+  - first:
+      213: 2750027871716588493
+    second: Goku_229
+  - first:
+      213: 3099619974912644967
+    second: Goku_230
+  - first:
+      213: 2497979353491195736
+    second: Goku_231
+  - first:
+      213: 9007992838065734236
+    second: Goku_232
+  - first:
+      213: 1811850571780819799
+    second: Goku_233
+  - first:
+      213: 2781977223200399602
+    second: Goku_234
+  - first:
+      213: -1324824524806917100
+    second: Goku_235
+  - first:
+      213: -7829713199150034550
+    second: Goku_236
+  - first:
+      213: 5438700864813126136
+    second: Goku_237
+  - first:
+      213: -8428446215147301322
+    second: Goku_238
+  - first:
+      213: 165907548419278127
+    second: Goku_239
+  - first:
+      213: -2138825449955962315
+    second: Goku_240
+  - first:
+      213: -742127212761081269
+    second: Goku_241
+  - first:
+      213: 3282655305125977641
+    second: Goku_242
+  - first:
+      213: 5345165455634322641
+    second: Goku_243
+  - first:
+      213: 6547603700691821827
+    second: Goku_244
+  - first:
+      213: 2615083421663852135
+    second: Goku_245
+  - first:
+      213: -5972417424160629469
+    second: Goku_246
+  - first:
+      213: 5350893836096732623
+    second: Goku_247
+  - first:
+      213: -3061741920792052994
+    second: Goku_248
+  - first:
+      213: 8454228049901628307
+    second: Goku_249
+  - first:
+      213: 2885115166988256724
+    second: Goku_250
+  - first:
+      213: 1292692917982605889
+    second: Goku_251
+  - first:
+      213: -5218649164746603484
+    second: Goku_252
+  - first:
+      213: -2458170496503592463
+    second: Goku_253
+  - first:
+      213: -4166920966780102318
+    second: Goku_254
+  - first:
+      213: -1024042059020474076
+    second: Goku_255
+  - first:
+      213: 1233028046014430546
+    second: Goku_256
+  - first:
+      213: 2066169592750160692
+    second: Goku_257
+  - first:
+      213: -707578602682189057
+    second: Goku_258
+  - first:
+      213: -333240103092260297
+    second: Goku_259
+  - first:
+      213: 8388597702655725381
+    second: Goku_260
+  - first:
+      213: 3782292671166233621
+    second: Goku_261
+  - first:
+      213: 1914564110321839930
+    second: Goku_262
+  - first:
+      213: 6716487497500405189
+    second: Goku_263
+  - first:
+      213: 2461809353871894301
+    second: Goku_264
+  - first:
+      213: -245830987914582166
+    second: Goku_265
+  - first:
+      213: -4513106597623734737
+    second: Goku_266
+  - first:
+      213: 2142901816008685499
+    second: Goku_267
+  - first:
+      213: 1355982342444497548
+    second: Goku_268
+  - first:
+      213: 3544889810770034887
+    second: Goku_269
+  - first:
+      213: -2632079227035633715
+    second: Goku_270
+  - first:
+      213: -4397376265997599181
+    second: Goku_271
+  - first:
+      213: 6362148709270933905
+    second: Goku_272
+  - first:
+      213: 742843960494785743
+    second: Goku_273
+  - first:
+      213: -484562032247117182
+    second: Goku_274
+  - first:
+      213: -4331093260031146791
+    second: Goku_275
+  - first:
+      213: 2998186501258048205
+    second: Goku_276
+  - first:
+      213: -4257275407889298415
+    second: Goku_277
+  - first:
+      213: 7773429902623804867
+    second: Goku_278
+  - first:
+      213: 5140933562623892319
+    second: Goku_279
+  - first:
+      213: 7645218116363672032
+    second: Goku_280
+  - first:
+      213: 3072671392157978724
+    second: Goku_281
+  - first:
+      213: -9063969756701880432
+    second: Goku_282
+  - first:
+      213: -6822530201937545398
+    second: Goku_283
+  - first:
+      213: 5458433373803786237
+    second: Goku_284
+  - first:
+      213: 1060282447464719194
+    second: Goku_285
+  - first:
+      213: 4935129517485563783
+    second: Goku_286
+  - first:
+      213: -2356169292681177570
+    second: Goku_287
+  - first:
+      213: -8279321904079372135
+    second: Goku_288
+  - first:
+      213: 2839380665494338193
+    second: Goku_289
+  - first:
+      213: 1495404574981391632
+    second: Goku_290
+  - first:
+      213: 6152580749194581066
+    second: Goku_291
+  - first:
+      213: -4759541742497733155
+    second: Goku_292
+  - first:
+      213: -8980609266171299983
+    second: Goku_293
+  - first:
+      213: -2629080862171434681
+    second: Goku_294
+  - first:
+      213: -2049575570203969987
+    second: Goku_295
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Goku_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 7989
+        width: 137
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ac56e8846928bc0800000000000000
+      internalID: -3782295498666948096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_1
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 7989
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff25a17565306830800000000000000
+      internalID: 4062305573702807536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 7989
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1525e01032cfeffd0800000000000000
+      internalID: -2306128731895344559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_3
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 7989
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01442230653a57060800000000000000
+      internalID: 6950641189731320848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_4
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 7989
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733ecb34a81f8d550800000000000000
+      internalID: 6185959664337609527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_5
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 7989
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0145710d9a6804f0800000000000000
+      internalID: -862322106074578673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 7878
+        width: 107
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5a1922a3e8e9660800000000000000
+      internalID: 7394504018528150993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_7
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 7878
+        width: 107
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22777ea738ebd8b0800000000000000
+      internalID: -5126248424983268821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_8
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 7878
+        width: 107
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434f692f2da092d30800000000000000
+      internalID: 4407065611488130100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_9
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 7878
+        width: 107
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a25334f1ecac940800000000000000
+      internalID: 5317288943731157546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 7763
+        width: 107
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3905002c4e0a650800000000000000
+      internalID: 6242240605415576480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_11
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 7763
+        width: 108
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e137de8fad3f2ba0800000000000000
+      internalID: -6111598345093434905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_12
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 7763
+        width: 111
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e280c9146626f05c0800000000000000
+      internalID: -4247067732260157394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_13
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 7763
+        width: 113
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379d6346d1052ca80800000000000000
+      internalID: -8448101863828039309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_14
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 7652
+        width: 101
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9758f54747c56ef0800000000000000
+      internalID: -115467106497570914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_15
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 7652
+        width: 100
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3c776dec5f2e400800000000000000
+      internalID: 352113989598561218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_16
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 7652
+        width: 99
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c67f1652fcb21620800000000000000
+      internalID: 2743462872035063496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_17
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 7652
+        width: 99
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf477fb28122c6a80800000000000000
+      internalID: -8472359311778548484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_18
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 7533
+        width: 108
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92577679281db5c80800000000000000
+      internalID: -8332836326702877399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_19
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 7533
+        width: 107
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc8f987de3a3a840800000000000000
+      internalID: 5234207432260947187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_20
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 7533
+        width: 105
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a44358a90df5e240800000000000000
+      internalID: 4820537194090546344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_21
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 7533
+        width: 101
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6018c50bf234a5580800000000000000
+      internalID: -8837677446659800826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_22
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 7533
+        width: 97
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500c9898c7f13e110800000000000000
+      internalID: 1288908538102005765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_23
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 7533
+        width: 96
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408c9c9f318fb8d00800000000000000
+      internalID: 976146508934662148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 7408
+        width: 96
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15a1cc56de008d20800000000000000
+      internalID: 3278636842567705886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_25
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 7407
+        width: 97
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a36030af1377db0800000000000000
+      internalID: -4794308328450278840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_26
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 7407
+        width: 96
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b94b2181c253db0800000000000000
+      internalID: -4812892144870843533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_27
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 7306
+        width: 82
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783ef59b75f931780800000000000000
+      internalID: -8713445654910737529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_28
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 7303
+        width: 79
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cbe269bc2c38730800000000000000
+      internalID: 4000255073688927276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_29
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 7302
+        width: 74
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ddc9920af4b21e0800000000000000
+      internalID: -2221594441865700082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_30
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 7177
+        width: 72
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ae654bd5c483120800000000000000
+      internalID: 2393747167288683033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_31
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 7168
+        width: 65
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744e8021416a99120800000000000000
+      internalID: 2421148879820481607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_32
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 7168
+        width: 60
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd5a5b33c658f8f0800000000000000
+      internalID: -506559561564791340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_33
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 7003
+        width: 101
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75745fe4e1c2c02c0800000000000000
+      internalID: -4464144621945665705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_34
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 6999
+        width: 71
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c38b96cb144199f0800000000000000
+      internalID: -463514400555564091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_35
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 7006
+        width: 80
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bea2eb65cf3e820800000000000000
+      internalID: 2946476030718307130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_36
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 7030
+        width: 85
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2281dab70700c5f0800000000000000
+      internalID: -738582609108303313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_37
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 7018
+        width: 76
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605c47e97af08b40800000000000000
+      internalID: 5440623751342084193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_38
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 7003
+        width: 62
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c282d21b4d02dcb10800000000000000
+      internalID: 2003293507127420972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_39
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 7001
+        width: 55
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011a00f293b5f9f80800000000000000
+      internalID: -8097653303829028592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_40
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 7003
+        width: 99
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e44459fed9540510800000000000000
+      internalID: 1514434188903990499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_41
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 6891
+        width: 95
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51ac85f86a2b0d10800000000000000
+      internalID: 2092813082128327004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_42
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 6888
+        width: 94
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0781749dd654c110800000000000000
+      internalID: 1280243703758292747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_43
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 6893
+        width: 88
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639c834859ddaa870800000000000000
+      internalID: 8695005664830343478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_44
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 6775
+        width: 100
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20721823898a6dc90800000000000000
+      internalID: -7145338387140892926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_45
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 6803
+        width: 145
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9806f521516fcfbf0800000000000000
+      internalID: -289085705695567735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_46
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 6764
+        width: 76
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51baf7515804664c0800000000000000
+      internalID: -4294674254315672811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_47
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 6625
+        width: 103
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4b17764ce737420800000000000000
+      internalID: 2626582389701326049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_48
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 6645
+        width: 108
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6838cad6ed5cc3760800000000000000
+      internalID: 7439038243622650758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_49
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 6629
+        width: 88
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7fbf44bc020c1c0800000000000000
+      internalID: -4485549171453200449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_50
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 6526
+        width: 100
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa37f1c2cf1acce0800000000000000
+      internalID: -1384259014124684631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_51
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 6556
+        width: 167
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965c185216d4ff5e0800000000000000
+      internalID: -1873693840326408855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_52
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 6525
+        width: 106
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02680c4dd11169f20800000000000000
+      internalID: 3428946986110322208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_53
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 6366
+        width: 57
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a534be0f85ef6350800000000000000
+      internalID: 6012276430152676776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_54
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 6366
+        width: 52
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf24b52d9cbedbe60800000000000000
+      internalID: 7979793366820537084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_55
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 6367
+        width: 74
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb5982f72e639480800000000000000
+      internalID: -8893643721274729535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_56
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 6372
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467634865cbcf2230800000000000000
+      internalID: 3616333074520041316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_57
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 6372
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f94507ba984dba0800000000000000
+      internalID: -6065071428744208587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_58
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 6245
+        width: 87
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1d0d8f505306120800000000000000
+      internalID: 2404980500781388272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_59
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 6244
+        width: 145
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb60a41e3355dfce0800000000000000
+      internalID: -1369845030339344706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_60
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 6245
+        width: 132
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4780fe788b2b1b0800000000000000
+      internalID: -5642244489171405575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_61
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 6246
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf992af6465699c0800000000000000
+      internalID: -3920851562734706758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_62
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 6098
+        width: 75
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68dae442505fa340800000000000000
+      internalID: 4877205235739318382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_63
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 6123
+        width: 125
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43a417864160dca0800000000000000
+      internalID: -5994184148488248502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_64
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 6129
+        width: 135
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac0bc2ff83909ae0800000000000000
+      internalID: -1544572425725080403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_65
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 6103
+        width: 88
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de558bb4294370b0800000000000000
+      internalID: -5732157478598779178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_66
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 6110
+        width: 115
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01d51b8d40b42fe0800000000000000
+      internalID: -1214652152390758132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_67
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 6091
+        width: 99
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d444155538721c0800000000000000
+      internalID: -4528506497838854804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_68
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 5958
+        width: 102
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd680627a5578efa0800000000000000
+      internalID: -5771233891148855585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_69
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 5958
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9edaf2f0678c7280800000000000000
+      internalID: -9044205101203661154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_70
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 5958
+        width: 127
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86242417450ba4e60800000000000000
+      internalID: 7947358369172570728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_71
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 5959
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea2232290a8e5d40800000000000000
+      internalID: 5575045160564304620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_72
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 5959
+        width: 128
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e17f3ddb4ab3b30800000000000000
+      internalID: 4268186207075638859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_73
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 5959
+        width: 104
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12463f4d481e88dd0800000000000000
+      internalID: -2483487233870175199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_74
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 5848
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280adfdbe803ae4a0800000000000000
+      internalID: -6563380117308071806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_75
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 5849
+        width: 134
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c010589f14e51d530800000000000000
+      internalID: 3877984391594836236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_76
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 5848
+        width: 132
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77dcd30f80474c50800000000000000
+      internalID: 6649354357825132413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_77
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 5849
+        width: 108
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b1dbd67646c3b70800000000000000
+      internalID: 8880082960653294367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_78
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 5747
+        width: 76
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbc1f341a6bf1890800000000000000
+      internalID: -7485063251920565310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_79
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 5750
+        width: 117
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121ad068412501160800000000000000
+      internalID: 6994180469408244001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_80
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 5746
+        width: 175
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a7f3e1685c0fd60800000000000000
+      internalID: 7922048924368468608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_81
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 5746
+        width: 173
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2ee1077dfea8970800000000000000
+      internalID: 8758076133953430243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_82
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 5749
+        width: 142
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47347dc89d71dce0800000000000000
+      internalID: -1382185515390585012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_83
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 5749
+        width: 115
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44efe494a3178e140800000000000000
+      internalID: 4749170302214143556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_84
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 5604
+        width: 86
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19a0100726831ad0800000000000000
+      internalID: -2732693046820820708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_85
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 5632
+        width: 151
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766ce36da278e3690800000000000000
+      internalID: -7620504901411486105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_86
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 5625
+        width: 110
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d23200131d33da10800000000000000
+      internalID: 1932955817154327255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_87
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 5621
+        width: 81
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff4e295e97916d80800000000000000
+      internalID: -8259153535263944713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_88
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 5460
+        width: 83
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d948bba4cb7a047f0800000000000000
+      internalID: -630319520682376035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_89
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 5481
+        width: 102
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1648c8dce11abbad0800000000000000
+      internalID: -2685375599126739871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_90
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 5487
+        width: 98
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2951bd4adc57c70800000000000000
+      internalID: 8968300340912165602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_91
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 5463
+        width: 101
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0773282ae288b60800000000000000
+      internalID: 7748494434395189467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_92
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 5458
+        width: 93
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a2f652572a6d780800000000000000
+      internalID: -8658554609550284177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_93
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 5450
+        width: 74
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae0846171cb7eee0800000000000000
+      internalID: -1231809165718450523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_94
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 5333
+        width: 92
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a788f90dc15d480800000000000000
+      internalID: -8875155808308397409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_95
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 5331
+        width: 91
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af135588e6eeaa40800000000000000
+      internalID: 5381492491097939874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_96
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 5319
+        width: 88
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1dda3327f4d66c0800000000000000
+      internalID: -4148572329826463325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_97
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 5319
+        width: 108
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b3f9f51d2b2d3f0800000000000000
+      internalID: -877442365061645411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_98
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 5322
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82328779001466270800000000000000
+      internalID: 8243347638745309992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_99
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 5323
+        width: 89
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2650c574b4e504840800000000000000
+      internalID: 5206264846653064546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_100
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 5196
+        width: 103
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e2d446b98c2c880800000000000000
+      internalID: -8592084569341219258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_101
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 5177
+        width: 115
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c49868346d3d51e0800000000000000
+      internalID: -2207540741689273147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_102
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 5173
+        width: 105
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fa9c070d5c24120800000000000000
+      internalID: 2396695450750660448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_103
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 5166
+        width: 79
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f4da5486852f1d0800000000000000
+      internalID: -3318492770549805296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_104
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 5020
+        width: 102
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d6e2494d0778960800000000000000
+      internalID: 7604170554159820118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_105
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 5038
+        width: 123
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f839eff4d0e34e0800000000000000
+      internalID: -2000146547281260749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_106
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 5037
+        width: 114
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2811e6417f6b6df80800000000000000
+      internalID: -8082071308953841278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_107
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 5011
+        width: 110
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b44aebdb70ef840800000000000000
+      internalID: 5259649926343969652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_108
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 5011
+        width: 94
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f8056f0ff15eb30800000000000000
+      internalID: 4315890937689575171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_109
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 5013
+        width: 79
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc6e80590456a1c0800000000000000
+      internalID: -4492811179272540961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_110
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 4864
+        width: 95
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6377b025ead239530800000000000000
+      internalID: 3860479532310689590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_111
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 4868
+        width: 96
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2700eff57a8d60110800000000000000
+      internalID: 1226906161886658674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_112
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 4854
+        width: 135
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542dc22127da5fd40800000000000000
+      internalID: 5617586815657366085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_113
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 4856
+        width: 144
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a38778b6754d14f0800000000000000
+      internalID: -856451977927228510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_114
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 4865
+        width: 99
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6168277956d08a450800000000000000
+      internalID: 6100140425257059862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_115
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 4866
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d659ca383e16eb7b0800000000000000
+      internalID: -5206616489399118483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_116
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 4701
+        width: 92
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951dab3b81aee7470800000000000000
+      internalID: 8394404147280662873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_117
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 4701
+        width: 82
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc822d575862aed0800000000000000
+      internalID: -2404244526628434752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_118
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 4701
+        width: 104
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f544a8916a2a59110800000000000000
+      internalID: 1267097704451425375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_119
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 4701
+        width: 105
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70dd1a249297daf0800000000000000
+      internalID: -371667279175364482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_120
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 4701
+        width: 107
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50097a5c660ca4d0800000000000000
+      internalID: -3122113379230482338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_121
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 4699
+        width: 117
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3254ece8b96df32e0800000000000000
+      internalID: -2143758934000909021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_122
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 4571
+        width: 104
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a554826e280eec00800000000000000
+      internalID: 931691168226629030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_123
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 4572
+        width: 109
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545afda9b56485130800000000000000
+      internalID: 3555669265063322949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_124
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 4575
+        width: 124
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77fe2c2772bec4e0800000000000000
+      internalID: -1959432562947459205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_125
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 4575
+        width: 147
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02998bbf540960910800000000000000
+      internalID: 1803287331058784544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_126
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 4575
+        width: 141
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c044c6d0f297749e0800000000000000
+      internalID: -1637206696530263028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_127
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 4575
+        width: 128
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76b99b5c776b51f0800000000000000
+      internalID: -1055135903877843334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_128
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 4400
+        width: 87
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027a3625133220be0800000000000000
+      internalID: -1512607830100433120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_129
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 4406
+        width: 89
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c266017ed8f41f0800000000000000
+      internalID: -1058471363856684032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_130
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 4406
+        width: 94
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93137dc6de6ac4870800000000000000
+      internalID: 8668486921444864313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_131
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 4396
+        width: 83
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112f0060ccb6b7c00800000000000000
+      internalID: 899431074608771601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_132
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 4397
+        width: 92
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45264e7b8ddb312e0800000000000000
+      internalID: -2156171058084552108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_133
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 4395
+        width: 70
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacdee3f233eb49b0800000000000000
+      internalID: -5094728745459196754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_134
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 4259
+        width: 106
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e544453760c161710800000000000000
+      internalID: 1663547926390260830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_135
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 4259
+        width: 129
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ea79ad6c06235c0800000000000000
+      internalID: -4237217892215050741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_136
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 4259
+        width: 127
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba902a1ca013bc8a0800000000000000
+      internalID: -6283874932797339221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_137
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 4259
+        width: 98
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e499f6c2a39d76a00800000000000000
+      internalID: 749806706857318734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_138
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 4260
+        width: 129
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40870cf8fb58911b0800000000000000
+      internalID: -5685365996781537276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_139
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 4260
+        width: 129
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e17982656da4cf0800000000000000
+      internalID: -267165562338599380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_140
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 4101
+        width: 76
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7300f21d8f4a1bd50800000000000000
+      internalID: 6751358704973447223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_141
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 4118
+        width: 88
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c8e48f14b308620800000000000000
+      internalID: 2774282524985035817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_142
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 4110
+        width: 89
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f5f4aef1f0c6710800000000000000
+      internalID: 1687740590106566511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_143
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 4105
+        width: 88
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f37c48c2acbcf240800000000000000
+      internalID: 4826940307965506545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_144
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 4107
+        width: 97
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d60080ce9312e580800000000000000
+      internalID: -8799449149373151530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_145
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 4112
+        width: 99
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8183ba4ec7a89dd0800000000000000
+      internalID: -2479047090409078389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_146
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 3975
+        width: 121
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba4f550a925e0380800000000000000
+      internalID: -9003167783598470473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_147
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 3981
+        width: 101
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99bdf24dbc53c720800000000000000
+      internalID: 2865235755880266139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_148
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 3978
+        width: 139
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7c8f6034706eb40800000000000000
+      internalID: 5469066781949216704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_149
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 3984
+        width: 138
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea123f9d022c10d0800000000000000
+      internalID: -3450845772571862289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_150
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 3988
+        width: 129
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382e7173eb457f8a0800000000000000
+      internalID: -6271450780145294717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_151
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 3979
+        width: 117
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c96a394d4c7e9580800000000000000
+      internalID: -8818474348961961533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_152
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 3838
+        width: 97
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11526296a8c69ba50800000000000000
+      internalID: 6537375675830379793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_153
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 3814
+        width: 81
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7889a4136370f16d0800000000000000
+      internalID: -3017685295978342265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_154
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 3837
+        width: 79
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0219e25e1229a5c0800000000000000
+      internalID: -4203791263538277877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_155
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 3855
+        width: 157
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daecc2072f705c4d0800000000000000
+      internalID: -3115074829411365203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_156
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 3855
+        width: 153
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412d9a3e79fe7e380800000000000000
+      internalID: -8941915099482172908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_157
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 3848
+        width: 136
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e1e7376db2e7c60800000000000000
+      internalID: 7817734203222400598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_158
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 3651
+        width: 71
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dc0f7aa0cc90930800000000000000
+      internalID: 4110040481091603820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_159
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 3676
+        width: 95
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3b3581b7650b9a0800000000000000
+      internalID: -6219375998709550166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_160
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3673
+        width: 119
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d095505caa7e3e770800000000000000
+      internalID: 8639003230862661901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_161
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 3675
+        width: 96
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936a22e48409bcf50800000000000000
+      internalID: 6902769494098355769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_162
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 3711
+        width: 111
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8bcf4e348295410800000000000000
+      internalID: 1466247425755494568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_163
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 3656
+        width: 72
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76294d82130e84060800000000000000
+      internalID: 6938041727707288167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_164
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3495
+        width: 87
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28b81ac4d8058a90800000000000000
+      internalID: -7312428709949425619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_165
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 3495
+        width: 88
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b286997ef08360500800000000000000
+      internalID: 362038461011159083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_166
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 3495
+        width: 86
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47114906c5a5aa10800000000000000
+      internalID: 1920123086120752973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_167
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 3494
+        width: 90
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7606eb6a900b0f0800000000000000
+      internalID: -1103371296942561343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_168
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 3494
+        width: 94
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e666a2f89ac152060800000000000000
+      internalID: 6927975116356347502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_169
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 3499
+        width: 79
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f576abbfba6a0d30800000000000000
+      internalID: 4398445357800257008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_170
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 3498
+        width: 84
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91a1afd62a4010c0800000000000000
+      internalID: -4607100887978892900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_171
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 3498
+        width: 95
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66e684c23a90eb70800000000000000
+      internalID: 8926304004284540523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_172
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 3497
+        width: 103
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90a37f7344a464e0800000000000000
+      internalID: -1989284525582868323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_173
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 3497
+        width: 109
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae57eb95addc27c10800000000000000
+      internalID: 2049927118099215850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_174
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 3496
+        width: 120
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284bf0908b65f2740800000000000000
+      internalID: 5129413849024279682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_175
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3496
+        width: 119
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af04305875baca900800000000000000
+      internalID: 697120434717671674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_176
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 3495
+        width: 108
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4022f1eb1a141f10800000000000000
+      internalID: 2239443621767159882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_177
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 3495
+        width: 117
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05514eb2dcce36a0800000000000000
+      internalID: -6467506809350302451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_178
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 3496
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f209b6a35352363e0800000000000000
+      internalID: -2061763293861933009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_179
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 3394
+        width: 122
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03e6ac5e3e38ca20800000000000000
+      internalID: 3082782382498439951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_180
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 3399
+        width: 130
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d617b158d7a073730800000000000000
+      internalID: 3978660330025480557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_181
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 3393
+        width: 137
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c445d1c22925850800000000000000
+      internalID: 6364309941596212270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_182
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 3386
+        width: 166
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0bd92951b4db310800000000000000
+      internalID: 1422375613345149156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_183
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 3384
+        width: 172
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0a00febac0928f0800000000000000
+      internalID: -564906345669549908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_184
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 3366
+        width: 95
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a45d39a9632a830800000000000000
+      internalID: 4080884249884183172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_185
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 3196
+        width: 69
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb2b2b49915c2d20800000000000000
+      internalID: 3255066349514992574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_186
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 3195
+        width: 100
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084a1cc7ccf63eec0800000000000000
+      internalID: -3538861958126001024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_187
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 3195
+        width: 71
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e5f4eea5ca35bf0800000000000000
+      internalID: -336736040577442193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_188
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 3195
+        width: 71
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889dd53f77e460700800000000000000
+      internalID: 506178285216848264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_189
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 3195
+        width: 70
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c2cf8a28c9589b0800000000000000
+      internalID: -5078480919795585940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_190
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 3213
+        width: 81
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abc3b14c01660190800000000000000
+      internalID: -7996597383079933015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_191
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 3240
+        width: 106
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7416faf7513a690800000000000000
+      internalID: -7592200908669106244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_192
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 3241
+        width: 106
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9488b1abbb90820800000000000000
+      internalID: 2885043444307741115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_193
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 3234
+        width: 102
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03930721682fc540800000000000000
+      internalID: 5030283706527617803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_194
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 3218
+        width: 100
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b45b7d480755c10800000000000000
+      internalID: 2041661721939364679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_195
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 3029
+        width: 82
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9454535ec5b763db0800000000000000
+      internalID: -4812523512886114999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_196
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 3029
+        width: 89
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f230c833979f5b0800000000000000
+      internalID: -5334099021344329911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_197
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 3030
+        width: 75
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2e6120824b8f640800000000000000
+      internalID: 5114035460805943984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_198
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 3033
+        width: 94
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfc979e954ec0aa0800000000000000
+      internalID: -6193324312720977985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_199
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 3033
+        width: 94
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf87832a5c8f19480800000000000000
+      internalID: -8894054261366163204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_200
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 3032
+        width: 76
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2917afffe2a4a7130800000000000000
+      internalID: 3565243620740723090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_201
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 3034
+        width: 103
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6567a73a957247790800000000000000
+      internalID: -7533353010735712682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_202
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 3034
+        width: 109
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac10c6a0c33b8dc0800000000000000
+      internalID: -3635755371647198039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_203
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 3033
+        width: 118
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9f8e71fb438a090800000000000000
+      internalID: -8023104740815996495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_204
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 3033
+        width: 119
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c37621c464e19d0800000000000000
+      internalID: -2801724625637655478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_205
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 3032
+        width: 108
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6d888efa029a3c0800000000000000
+      internalID: -4347908025356855577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_206
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 3032
+        width: 117
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60885d8f0a7951d40800000000000000
+      internalID: 5554512433056679942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_207
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 2851
+        width: 77
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151d6358dd6047bb0800000000000000
+      internalID: -4939315342826090159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_208
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 2865
+        width: 70
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599ab3ec1f33b8130800000000000000
+      internalID: 3570004243261401493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_209
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 2872
+        width: 86
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183dd8d49242b7d00800000000000000
+      internalID: 971409904441873281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_210
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2871
+        width: 116
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c3031e284df4c80800000000000000
+      internalID: -8336210726650626919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_211
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 2885
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4c94825aeedd4f0800000000000000
+      internalID: -802222765489142562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_212
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 2882
+        width: 64
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c844441be0d5e620800000000000000
+      internalID: 2802876051183913153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_213
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 2866
+        width: 93
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df43135efff9df90800000000000000
+      internalID: -6928225083952246826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_214
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2696
+        width: 72
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d2db761a2a01cc0800000000000000
+      internalID: -3742312476230996734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_215
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 2696
+        width: 93
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d942cecc4b9db6e0800000000000000
+      internalID: -1820127920199153195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_216
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 2709
+        width: 85
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02aa71abd65e51160800000000000000
+      internalID: 6995749855626242592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_217
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 2733
+        width: 163
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e4ffc153299fef0800000000000000
+      internalID: -73867162057486690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_218
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 2763
+        width: 176
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f013b0f31a519370800000000000000
+      internalID: 8327536227673903347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_219
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 2570
+        width: 118
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca74de41a167f120800000000000000
+      internalID: 2447532267939330765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_220
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 2570
+        width: 108
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c43e8c443c62550800000000000000
+      internalID: 6135806242534411349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_221
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 2570
+        width: 111
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b487b983ec414d0800000000000000
+      internalID: -3164677895612773595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_222
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 2571
+        width: 113
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb424580c29020c80800000000000000
+      internalID: -8358107873723276097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_223
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 2571
+        width: 115
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46e3c842e3937630800000000000000
+      internalID: 3923642300462523982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_224
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 2569
+        width: 115
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6c0b994d5a4b4e0800000000000000
+      internalID: -1966764804723915032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_225
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 2568
+        width: 124
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5ac9c24cfe86c20800000000000000
+      internalID: 3200071161087829451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_226
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 2568
+        width: 128
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70823a65f97200f70800000000000000
+      internalID: 9151358008123664391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_227
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 2569
+        width: 114
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e42ebfbecefbea0800000000000000
+      internalID: -5854700492270973318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_228
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2412
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9e7e8c6e32d8c10800000000000000
+      internalID: 2057340078898276793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_229
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 2407
+        width: 104
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb371077cf0a2620800000000000000
+      internalID: 2750027871716588493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_230
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 2409
+        width: 117
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7679f57d1ff040b20800000000000000
+      internalID: 3099619974912644967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_231
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 2411
+        width: 103
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8574a15bcfa9aa220800000000000000
+      internalID: 2497979353491195736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_232
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2275
+        width: 96
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52cb2482c1d20d70800000000000000
+      internalID: 9007992838065734236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_233
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 2275
+        width: 82
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b8515de7cf42910800000000000000
+      internalID: 1811850571780819799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_234
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2275
+        width: 77
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f066128b819b9620800000000000000
+      internalID: 2781977223200399602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_235
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 2276
+        width: 82
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41478292d174d9de0800000000000000
+      internalID: -1324824524806917100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_236
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2142
+        width: 85
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8199773455475390800000000000000
+      internalID: -7829713199150034550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_237
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 2143
+        width: 100
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1dbcefe952a7b40800000000000000
+      internalID: 5438700864813126136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_238
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2021
+        width: 76
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636d8a9b2d4280b80800000000000000
+      internalID: -8428446215147301322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_239
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2022
+        width: 77
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f254619490c6d4200800000000000000
+      internalID: 165907548419278127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_240
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1869
+        width: 101
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5325fc2d59d5152e0800000000000000
+      internalID: -2138825449955962315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_241
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1870
+        width: 95
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a99316b3f63b5f0800000000000000
+      internalID: -742127212761081269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_242
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1871
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ed5169b955e8d20800000000000000
+      internalID: 3282655305125977641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_243
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1871
+        width: 82
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4d5c879a7dd2a40800000000000000
+      internalID: 5345165455634322641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_244
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1727
+        width: 97
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305e4c500e2cdda50800000000000000
+      internalID: 6547603700691821827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_245
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1728
+        width: 95
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76679464484aa4420800000000000000
+      internalID: 2615083421663852135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_246
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1595
+        width: 84
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d5d86fef5bd1da0800000000000000
+      internalID: -5972417424160629469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_247
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1594
+        width: 73
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd7f5bf791324a40800000000000000
+      internalID: 5350893836096732623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_248
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1495
+        width: 119
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa7441e1f18285d0800000000000000
+      internalID: -3061741920792052994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_249
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1493
+        width: 105
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ba7847e93735570800000000000000
+      internalID: 8454228049901628307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_250
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1493
+        width: 106
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d54d6855fcf90820800000000000000
+      internalID: 2885115166988256724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_251
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1493
+        width: 117
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14234042c5190f110800000000000000
+      internalID: 1292692917982605889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_252
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1387
+        width: 105
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424c3e7fb32a397b0800000000000000
+      internalID: -5218649164746603484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_253
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1386
+        width: 126
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9ce8615f2d2edd0800000000000000
+      internalID: -2458170496503592463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_254
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1280
+        width: 101
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259d1ff357f1c26c0800000000000000
+      internalID: -4166920966780102318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_255
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1278
+        width: 113
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42966054c2fd9c1f0800000000000000
+      internalID: -1024042059020474076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_256
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1159
+        width: 108
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25db8c899789c1110800000000000000
+      internalID: 1233028046014430546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_257
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1196
+        width: 145
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b369d2c428cac10800000000000000
+      internalID: 2066169592750160692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_258
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1175
+        width: 94
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaf570820d2e26f0800000000000000
+      internalID: -707578602682189057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_259
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1206
+        width: 102
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732754e44e7106bf0800000000000000
+      internalID: -333240103092260297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_260
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1023
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fc3767a294a6470800000000000000
+      internalID: 8388597702655725381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_261
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1024
+        width: 96
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c3d6d15276d7430800000000000000
+      internalID: 3782292671166233621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_262
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1022
+        width: 83
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fe17f1ae5e19a10800000000000000
+      internalID: 1914564110321839930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_263
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1019
+        width: 94
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd2dd22bc1c53d50800000000000000
+      internalID: 6716487497500405189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_264
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 888
+        width: 119
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17a44a609a1a2220800000000000000
+      internalID: 2461809353871894301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_265
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 885
+        width: 94
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67619ad402a69cf0800000000000000
+      internalID: -245830987914582166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_266
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 914
+        width: 101
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e5a2ff5793e51c0800000000000000
+      internalID: -4513106597623734737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_267
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 919
+        width: 94
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7bcbb19dd1dbd10800000000000000
+      internalID: 2142901816008685499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_268
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 784
+        width: 140
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a3b1391ca61d210800000000000000
+      internalID: 1355982342444497548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_269
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 787
+        width: 120
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c089d2508af13130800000000000000
+      internalID: 3544889810770034887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_270
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 774
+        width: 153
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc73bdb63e9f87bd0800000000000000
+      internalID: -2632079227035633715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_271
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 781
+        width: 132
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33eba79959169f2c0800000000000000
+      internalID: -4397376265997599181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_272
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 775
+        width: 86
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191dd400b84ea4850800000000000000
+      internalID: 6362148709270933905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_273
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 785
+        width: 90
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc406d475ac1f4a00800000000000000
+      internalID: 742843960494785743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_274
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 785
+        width: 95
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ae444266d7649f0800000000000000
+      internalID: -484562032247117182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_275
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 599
+        width: 101
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d441ca80add4e3c0800000000000000
+      internalID: -4331093260031146791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_276
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 668
+        width: 81
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc27bd1ecb2bb9920800000000000000
+      internalID: 2998186501258048205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_277
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 658
+        width: 81
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c80c1929e1be4c0800000000000000
+      internalID: -4257275407889298415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_278
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 627
+        width: 90
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd8a40af45c0eb60800000000000000
+      internalID: 7773429902623804867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_279
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 604
+        width: 86
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b941e56d3485740800000000000000
+      internalID: 5140933562623892319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_280
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 595
+        width: 99
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9dc38ee55491a60800000000000000
+      internalID: 7645218116363672032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_281
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 596
+        width: 96
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460d419f95254aa20800000000000000
+      internalID: 3072671392157978724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_282
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 597
+        width: 96
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f86ec778f463280800000000000000
+      internalID: -9063969756701880432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_283
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 443
+        width: 89
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47732cbde08151a0800000000000000
+      internalID: -6822530201937545398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_284
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 443
+        width: 69
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff26b3cb3040cb40800000000000000
+      internalID: 5458433373803786237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_285
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 442
+        width: 59
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5367b2b441e6be00800000000000000
+      internalID: 1060282447464719194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_286
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 442
+        width: 59
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f9542162a1d7440800000000000000
+      internalID: 4935129517485563783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_287
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 285
+        width: 103
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e161e0703843d4fd0800000000000000
+      internalID: -2356169292681177570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_288
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 288
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9900d3e0890f91d80800000000000000
+      internalID: -8279321904079372135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_289
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 287
+        width: 82
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19af6eceba1876720800000000000000
+      internalID: 2839380665494338193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_290
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 286
+        width: 83
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0158247b98eb0c410800000000000000
+      internalID: 1495404574981391632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_291
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 286
+        width: 98
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4456a7f79b526550800000000000000
+      internalID: 6152580749194581066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_292
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 146
+        width: 106
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd567c89006b2fdb0800000000000000
+      internalID: -4759541742497733155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_293
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 147
+        width: 105
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177374724777e5380800000000000000
+      internalID: -8980609266171299983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_294
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 4
+        width: 93
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7417e74a2e0a38bd0800000000000000
+      internalID: -2629080862171434681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goku_295
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1
+        width: 96
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d367ca5c0e17e83e0800000000000000
+      internalID: -2049575570203969987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Goku_0: -3782295498666948096
+      Goku_1: 4062305573702807536
+      Goku_10: 6242240605415576480
+      Goku_100: -8592084569341219258
+      Goku_101: -2207540741689273147
+      Goku_102: 2396695450750660448
+      Goku_103: -3318492770549805296
+      Goku_104: 7604170554159820118
+      Goku_105: -2000146547281260749
+      Goku_106: -8082071308953841278
+      Goku_107: 5259649926343969652
+      Goku_108: 4315890937689575171
+      Goku_109: -4492811179272540961
+      Goku_11: -6111598345093434905
+      Goku_110: 3860479532310689590
+      Goku_111: 1226906161886658674
+      Goku_112: 5617586815657366085
+      Goku_113: -856451977927228510
+      Goku_114: 6100140425257059862
+      Goku_115: -5206616489399118483
+      Goku_116: 8394404147280662873
+      Goku_117: -2404244526628434752
+      Goku_118: 1267097704451425375
+      Goku_119: -371667279175364482
+      Goku_12: -4247067732260157394
+      Goku_120: -3122113379230482338
+      Goku_121: -2143758934000909021
+      Goku_122: 931691168226629030
+      Goku_123: 3555669265063322949
+      Goku_124: -1959432562947459205
+      Goku_125: 1803287331058784544
+      Goku_126: -1637206696530263028
+      Goku_127: -1055135903877843334
+      Goku_128: -1512607830100433120
+      Goku_129: -1058471363856684032
+      Goku_13: -8448101863828039309
+      Goku_130: 8668486921444864313
+      Goku_131: 899431074608771601
+      Goku_132: -2156171058084552108
+      Goku_133: -5094728745459196754
+      Goku_134: 1663547926390260830
+      Goku_135: -4237217892215050741
+      Goku_136: -6283874932797339221
+      Goku_137: 749806706857318734
+      Goku_138: -5685365996781537276
+      Goku_139: -267165562338599380
+      Goku_14: -115467106497570914
+      Goku_140: 6751358704973447223
+      Goku_141: 2774282524985035817
+      Goku_142: 1687740590106566511
+      Goku_143: 4826940307965506545
+      Goku_144: -8799449149373151530
+      Goku_145: -2479047090409078389
+      Goku_146: -9003167783598470473
+      Goku_147: 2865235755880266139
+      Goku_148: 5469066781949216704
+      Goku_149: -3450845772571862289
+      Goku_15: 352113989598561218
+      Goku_150: -6271450780145294717
+      Goku_151: -8818474348961961533
+      Goku_152: 6537375675830379793
+      Goku_153: -3017685295978342265
+      Goku_154: -4203791263538277877
+      Goku_155: -3115074829411365203
+      Goku_156: -8941915099482172908
+      Goku_157: 7817734203222400598
+      Goku_158: 4110040481091603820
+      Goku_159: -6219375998709550166
+      Goku_16: 2743462872035063496
+      Goku_160: 8639003230862661901
+      Goku_161: 6902769494098355769
+      Goku_162: 1466247425755494568
+      Goku_163: 6938041727707288167
+      Goku_164: -7312428709949425619
+      Goku_165: 362038461011159083
+      Goku_166: 1920123086120752973
+      Goku_167: -1103371296942561343
+      Goku_168: 6927975116356347502
+      Goku_169: 4398445357800257008
+      Goku_17: -8472359311778548484
+      Goku_170: -4607100887978892900
+      Goku_171: 8926304004284540523
+      Goku_172: -1989284525582868323
+      Goku_173: 2049927118099215850
+      Goku_174: 5129413849024279682
+      Goku_175: 697120434717671674
+      Goku_176: 2239443621767159882
+      Goku_177: -6467506809350302451
+      Goku_178: -2061763293861933009
+      Goku_179: 3082782382498439951
+      Goku_18: -8332836326702877399
+      Goku_180: 3978660330025480557
+      Goku_181: 6364309941596212270
+      Goku_182: 1422375613345149156
+      Goku_183: -564906345669549908
+      Goku_184: 4080884249884183172
+      Goku_185: 3255066349514992574
+      Goku_186: -3538861958126001024
+      Goku_187: -336736040577442193
+      Goku_188: 506178285216848264
+      Goku_189: -5078480919795585940
+      Goku_19: 5234207432260947187
+      Goku_190: -7996597383079933015
+      Goku_191: -7592200908669106244
+      Goku_192: 2885043444307741115
+      Goku_193: 5030283706527617803
+      Goku_194: 2041661721939364679
+      Goku_195: -4812523512886114999
+      Goku_196: -5334099021344329911
+      Goku_197: 5114035460805943984
+      Goku_198: -6193324312720977985
+      Goku_199: -8894054261366163204
+      Goku_2: -2306128731895344559
+      Goku_20: 4820537194090546344
+      Goku_200: 3565243620740723090
+      Goku_201: -7533353010735712682
+      Goku_202: -3635755371647198039
+      Goku_203: -8023104740815996495
+      Goku_204: -2801724625637655478
+      Goku_205: -4347908025356855577
+      Goku_206: 5554512433056679942
+      Goku_207: -4939315342826090159
+      Goku_208: 3570004243261401493
+      Goku_209: 971409904441873281
+      Goku_21: -8837677446659800826
+      Goku_210: -8336210726650626919
+      Goku_211: -802222765489142562
+      Goku_212: 2802876051183913153
+      Goku_213: -6928225083952246826
+      Goku_214: -3742312476230996734
+      Goku_215: -1820127920199153195
+      Goku_216: 6995749855626242592
+      Goku_217: -73867162057486690
+      Goku_218: 8327536227673903347
+      Goku_219: 2447532267939330765
+      Goku_22: 1288908538102005765
+      Goku_220: 6135806242534411349
+      Goku_221: -3164677895612773595
+      Goku_222: -8358107873723276097
+      Goku_223: 3923642300462523982
+      Goku_224: -1966764804723915032
+      Goku_225: 3200071161087829451
+      Goku_226: 9151358008123664391
+      Goku_227: -5854700492270973318
+      Goku_228: 2057340078898276793
+      Goku_229: 2750027871716588493
+      Goku_23: 976146508934662148
+      Goku_230: 3099619974912644967
+      Goku_231: 2497979353491195736
+      Goku_232: 9007992838065734236
+      Goku_233: 1811850571780819799
+      Goku_234: 2781977223200399602
+      Goku_235: -1324824524806917100
+      Goku_236: -7829713199150034550
+      Goku_237: 5438700864813126136
+      Goku_238: -8428446215147301322
+      Goku_239: 165907548419278127
+      Goku_24: 3278636842567705886
+      Goku_240: -2138825449955962315
+      Goku_241: -742127212761081269
+      Goku_242: 3282655305125977641
+      Goku_243: 5345165455634322641
+      Goku_244: 6547603700691821827
+      Goku_245: 2615083421663852135
+      Goku_246: -5972417424160629469
+      Goku_247: 5350893836096732623
+      Goku_248: -3061741920792052994
+      Goku_249: 8454228049901628307
+      Goku_25: -4794308328450278840
+      Goku_250: 2885115166988256724
+      Goku_251: 1292692917982605889
+      Goku_252: -5218649164746603484
+      Goku_253: -2458170496503592463
+      Goku_254: -4166920966780102318
+      Goku_255: -1024042059020474076
+      Goku_256: 1233028046014430546
+      Goku_257: 2066169592750160692
+      Goku_258: -707578602682189057
+      Goku_259: -333240103092260297
+      Goku_26: -4812892144870843533
+      Goku_260: 8388597702655725381
+      Goku_261: 3782292671166233621
+      Goku_262: 1914564110321839930
+      Goku_263: 6716487497500405189
+      Goku_264: 2461809353871894301
+      Goku_265: -245830987914582166
+      Goku_266: -4513106597623734737
+      Goku_267: 2142901816008685499
+      Goku_268: 1355982342444497548
+      Goku_269: 3544889810770034887
+      Goku_27: -8713445654910737529
+      Goku_270: -2632079227035633715
+      Goku_271: -4397376265997599181
+      Goku_272: 6362148709270933905
+      Goku_273: 742843960494785743
+      Goku_274: -484562032247117182
+      Goku_275: -4331093260031146791
+      Goku_276: 2998186501258048205
+      Goku_277: -4257275407889298415
+      Goku_278: 7773429902623804867
+      Goku_279: 5140933562623892319
+      Goku_28: 4000255073688927276
+      Goku_280: 7645218116363672032
+      Goku_281: 3072671392157978724
+      Goku_282: -9063969756701880432
+      Goku_283: -6822530201937545398
+      Goku_284: 5458433373803786237
+      Goku_285: 1060282447464719194
+      Goku_286: 4935129517485563783
+      Goku_287: -2356169292681177570
+      Goku_288: -8279321904079372135
+      Goku_289: 2839380665494338193
+      Goku_29: -2221594441865700082
+      Goku_290: 1495404574981391632
+      Goku_291: 6152580749194581066
+      Goku_292: -4759541742497733155
+      Goku_293: -8980609266171299983
+      Goku_294: -2629080862171434681
+      Goku_295: -2049575570203969987
+      Goku_3: 6950641189731320848
+      Goku_30: 2393747167288683033
+      Goku_31: 2421148879820481607
+      Goku_32: -506559561564791340
+      Goku_33: -4464144621945665705
+      Goku_34: -463514400555564091
+      Goku_35: 2946476030718307130
+      Goku_36: -738582609108303313
+      Goku_37: 5440623751342084193
+      Goku_38: 2003293507127420972
+      Goku_39: -8097653303829028592
+      Goku_4: 6185959664337609527
+      Goku_40: 1514434188903990499
+      Goku_41: 2092813082128327004
+      Goku_42: 1280243703758292747
+      Goku_43: 8695005664830343478
+      Goku_44: -7145338387140892926
+      Goku_45: -289085705695567735
+      Goku_46: -4294674254315672811
+      Goku_47: 2626582389701326049
+      Goku_48: 7439038243622650758
+      Goku_49: -4485549171453200449
+      Goku_5: -862322106074578673
+      Goku_50: -1384259014124684631
+      Goku_51: -1873693840326408855
+      Goku_52: 3428946986110322208
+      Goku_53: 6012276430152676776
+      Goku_54: 7979793366820537084
+      Goku_55: -8893643721274729535
+      Goku_56: 3616333074520041316
+      Goku_57: -6065071428744208587
+      Goku_58: 2404980500781388272
+      Goku_59: -1369845030339344706
+      Goku_6: 7394504018528150993
+      Goku_60: -5642244489171405575
+      Goku_61: -3920851562734706758
+      Goku_62: 4877205235739318382
+      Goku_63: -5994184148488248502
+      Goku_64: -1544572425725080403
+      Goku_65: -5732157478598779178
+      Goku_66: -1214652152390758132
+      Goku_67: -4528506497838854804
+      Goku_68: -5771233891148855585
+      Goku_69: -9044205101203661154
+      Goku_7: -5126248424983268821
+      Goku_70: 7947358369172570728
+      Goku_71: 5575045160564304620
+      Goku_72: 4268186207075638859
+      Goku_73: -2483487233870175199
+      Goku_74: -6563380117308071806
+      Goku_75: 3877984391594836236
+      Goku_76: 6649354357825132413
+      Goku_77: 8880082960653294367
+      Goku_78: -7485063251920565310
+      Goku_79: 6994180469408244001
+      Goku_8: 4407065611488130100
+      Goku_80: 7922048924368468608
+      Goku_81: 8758076133953430243
+      Goku_82: -1382185515390585012
+      Goku_83: 4749170302214143556
+      Goku_84: -2732693046820820708
+      Goku_85: -7620504901411486105
+      Goku_86: 1932955817154327255
+      Goku_87: -8259153535263944713
+      Goku_88: -630319520682376035
+      Goku_89: -2685375599126739871
+      Goku_9: 5317288943731157546
+      Goku_90: 8968300340912165602
+      Goku_91: 7748494434395189467
+      Goku_92: -8658554609550284177
+      Goku_93: -1231809165718450523
+      Goku_94: -8875155808308397409
+      Goku_95: 5381492491097939874
+      Goku_96: -4148572329826463325
+      Goku_97: -877442365061645411
+      Goku_98: 8243347638745309992
+      Goku_99: 5206264846653064546
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
